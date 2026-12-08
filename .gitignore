@@ -82,3 +82,7 @@
 /build/x64/Release/TranslateToPgSolids.iobj
 *.bat
 
+
+# CMake build folder
+build/
+!CMakeLists.txt
