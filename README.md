@@ -75,6 +75,16 @@ Use a short build folder such as `BUILD_DIR`: Windows limits paths to 260 charac
 For a Release build, use `--config Release`.
 To debug, open `TranslateToPgSolids.sln` in the build folder. Its command arguments are set to the micro engine sample file.
 
+## Run options
+
+```
+TranslateToPgSolids <input CAD file> [--geom-and-tess | --tess-only]
+```
+
+* `--geom-and-tess` (default) reads exact geometry and tessellation. B-rep faces are linked to their CAD surfaces, so they can be queried.
+* `--tess-only` reads tessellation only. Faster, but B-rep faces have no CAD surface.
+* Double-click a face to select it. The console reports the face it was imported from: for a B-rep face, the type of its CAD surface; for a PolyBrep face, its number of triangles, and whether the whole representation item is a single mesh.
+
 ## Todo
 * Support edges - do not need at this time
 * Add app data to PG entities that point to PRC data
